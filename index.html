@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TFM as Policy: Learning to Act in Context with Tabular Foundation Models. Frozen TFMs acquire System 1 policies via in-context learning, adapt through context updates, and collaborate with LLM System 2 planners.">
+  <meta property="og:title" content="TFM as Policy: Learning to Act in Context with Tabular Foundation Models">
+  <meta property="og:description" content="Frozen tabular foundation models acquire System 1 policies through in-context learning, adapt via behavioral context updates, and execute local actions under LLM System 2 guidance.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/overview.png">
+  <title>TFM as Policy: Learning to Act in Context with Tabular Foundation Models</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="static/css/fonts.css">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/nerfies.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="demos-data.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="demos.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#abstract">Skip to content</a>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+              <h1 class="title is-1 publication-title">TFM as Policy: Learning to Act in Context with Tabular Foundation Models</h1>
+
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">Xiao-Wen Yang<sup>1,2,*</sup>,</span>
+                <span class="author-block">Jin Ye<sup>1,3,*</sup>,</span>
+                <span class="author-block">Miao Zhou<sup>1,3</sup>,</span>
+                <span class="author-block">Bei-Ning Ruan<sup>1,4</sup>,</span>
+                <span class="author-block">Peng-Yu Hua<sup>1,3</sup>,</span>
+                <span class="author-block">Ya-Jie Li<sup>1,3</sup>,</span>
+                <span class="author-block">Bo-Wen Shi<sup>1,3</sup>,</span>
+                <span class="author-block">Yu-Feng Li<sup>1,3</sup>,</span>
+                <span class="author-block">and Lan-Zhe Guo<sup>1,3,‡</sup></span>
+              </div>
+
+              <div class="publication-authors author-affiliations">
+                <span class="author-block"><sup>1</sup>National Key Laboratory for Novel Software Technology, Nanjing University, China</span>
+                <span class="author-block"><sup>2</sup>School of Artificial Intelligence, Nanjing University, China</span>
+                <span class="author-block"><sup>3</sup>School of Intelligence Science and Technology, Nanjing University, China</span>
+                <span class="author-block"><sup>4</sup>School of Mathematics, Nanjing University, China</span>
+              </div>
+
+              <p class="author-notes">
+                <sup>*</sup>Equal Contribution &nbsp;·&nbsp; <sup>‡</sup>Project Leader &nbsp;·&nbsp;
+                <a href="mailto:guolz@lamda.nju.edu.cn">guolz@lamda.nju.edu.cn</a>
+              </p>
+
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <!-- Replace this disabled button with an <a href="https://arxiv.org/abs/XXXX.XXXXX" ...> link once arXiv is live -->
+                  <span class="link-block">
+                    <button class="button is-normal is-rounded is-dark" disabled title="arXiv link coming soon">
+                      <span class="icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h8l5 5v15H6V2zm8 2v5h5l-5-5zM9 12v2h7v-2H9zm0 4v2h7v-2H9z"/></svg>
+                      </span>
+                      <span>Paper (arXiv coming soon)</span>
+                    </button>
+                  </span>
+                  <span class="link-block">
+                    <a href="https://github.com/LAMDA-NeSy/TFM-as-Policy" class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                      <span class="icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.64-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5.02 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+                      </span>
+                      <span>Code</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#resources" class="button is-normal is-rounded is-dark">
+                      <span>BibTeX</span>
+                    </a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaser / Figure 1 -->
+    <section class="hero teaser">
+      <div class="container is-max-desktop">
+        <div class="hero-body">
+          <figure class="overview-figure">
+            <a href="assets/overview.png" target="_blank" aria-label="Open full-resolution framework overview">
+              <img src="assets/overview.png" width="2342" height="1757" alt="TFM as Policy overview showing three mechanisms sharing one frozen tabular foundation model: (a) in-context policy acquisition from tabulated teacher trajectories, (b) policy adaptation through context updates while keeping parameters frozen, and (c) dual-system collaboration where an LLM System 2 supplies stage plans, goals, and action constraints to a frozen TFM System 1 executor.">
+            </a>
+            <figcaption>Figure 1. TFM as Policy: three mechanisms sharing one frozen tabular foundation model—(a) in-context policy acquisition, (b) policy adaptation through context updates, and (c) dual-system collaboration.</figcaption>
+          </figure>
+          <h2 class="subtitle has-text-centered">
+            Frozen tabular foundation models acquire System 1 policies in context, adapt through behavioral context updates without gradient optimization, and execute local actions under LLM System 2 guidance.
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abstract -->
+    <section class="section" id="abstract">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Abstract</h2>
+            <div class="content has-text-justified">
+              <p>
+                Large language models used as policies (LLM-as-policy) enable reasoning and planning, but invoking autoregressive inference for every local action incurs substantial overhead. The promise of System 1+System 2 collaboration has attracted interest in fast System 1 models, yet existing approaches, such as JEV, rely primarily on LLMs. We introduce <strong>TFM-as-Policy</strong>, a fundamentally different paradigm in which frozen tabular foundation models (TFMs) acquire System 1 policies through in-context learning. Behavioral demonstrations form tabular context for action selection, with outcome conditioning where applicable. New interaction experience updates this context without gradient-based optimization. For complex tasks, an LLM serves as System 2, handling high-level decisions while the TFM executes local actions.
+              </p>
+              <p>
+                We evaluate policy acquisition and context adaptation with <strong>TabPFN-3.5</strong> and <strong>TabICLv2</strong> on <strong>Atari</strong> (56 games) and <strong>Meta-World</strong> (50 tasks). Context adaptation improves aggregate success for both models on their respective Meta-World tasks with imperfect demonstration-only performance. On Atari, both models improve in some games and regress in others, showing task-dependent benefits from online adaptation. We evaluate dual-system collaboration on <strong>Pokémon</strong>, <strong>DoorKey</strong>, <strong>Catan</strong>, and <strong>Slay the Spire 2</strong>. Collaboration reduces LLM calls and input tokens on the first three tasks, preserving the observed LLM-only success rate on DoorKey and Catan while lowering the Pokémon win rate from 9/10 to 8/10. In Slay the Spire 2, collaboration raises the mean floor reached from 9.8 with PFN-only to 15.9 and reduces token use and active execution time by 74.8% and 76.1% relative to Codex-only, though its Act 1 clear rate remains 10%, compared with 100% for Codex-only. Together, the experiments demonstrate policy acquisition with frozen TFMs and identify the benefits and limitations of context adaptation and dual-system execution.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Method -->
+    <section class="section" id="method">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3">Method</h2>
+        <div class="content">
+          <div class="method-steps">
+            <article>
+              <h3 class="title is-4">1. In-Context Policy Acquisition</h3>
+              <p>
+                Demonstrations are tabulated into state–outcome–action rows using a fixed state encoder φ(s<sub>t</sub>) and observed outcomes c<sub>t</sub> = ℓ(τ, t). At execution, the frozen TFM predicts discrete actions (with invalid-action masking), per-coordinate continuous controls (with action clipping for Meta-World), or candidate state–action scores (Slay the Spire 2) conditioned on desired outcome c<sup>★</sup>.
+              </p>
+            </article>
+            <article>
+              <h3 class="title is-4">2. Context-Based Policy Adaptation</h3>
+              <p>
+                Autonomous rollouts E<sub>k</sub> accumulate in a trajectory buffer B<sub>k+1</sub> = B<sub>k</sub> ∪ E<sub>k</sub>. Between episodes, eligible transitions are labeled, deduplicated, and selected into a capacity-limited context C<sub>k+1</sub> (|C<sub>k+1</sub>| ≤ N) using source quotas and outcome-balanced round-robin sampling—updating policy behavior while keeping pretrained weights θ frozen.
+              </p>
+            </article>
+            <article>
+              <h3 class="title is-4">3. Dual-System Collaboration</h3>
+              <p>
+                At initialization and task-defined replanning events, an LLM System 2 produces a stage-level plan z<sub>j</sub>. A structured interface maps z<sub>j</sub> into an outcome goal c<sub>t</sub><sup>★</sup> = η(s<sub>t</sub>, z<sub>j</sub>) and stage-compatible action constraints A<sub>t</sub><sup>z</sup> = A(s<sub>t</sub>) ∩ Γ(s<sub>t</sub>, z<sub>j</sub>), allowing the frozen TFM System 1 to execute multiple local decisions per LLM call.
+              </p>
+            </article>
+          </div>
+
+          <div class="equation-grid">
+            <div class="equation">
+              <span>Outcome-Conditioned Policy</span>
+              <p>π<sup>(1)</sup><sub>θ,C</sub>(a | s, c<sup>★</sup>) = p<sub>θ</sub>(a | [φ(s), c<sup>★</sup>], C)</p>
+              <small>θ frozen · C behavioral table · c<sup>★</sup> desired outcome</small>
+            </div>
+            <div class="equation">
+              <span>Gradient-Free Context Update</span>
+              <p>C<sub>k+1</sub> = Select<sub>N</sub>(Tab<sub>ℓ</sub>(B<sub>k</sub> ∪ E<sub>k</sub>))</p>
+              <small>|C<sub>k+1</sub>| ≤ N · demo anchor + autonomous quota</small>
+            </div>
+            <div class="equation">
+              <span>Constrained System 1 Execution</span>
+              <p>a<sub>t</sub> = arg max<sub>a ∈ A<sub>t</sub><sup>z</sup></sub> p<sub>θ</sub>(a | [φ(s<sub>t</sub>), c<sub>t</sub><sup>★</sup>], C<sub>k</sub>)</p>
+              <small>c<sub>t</sub><sup>★</sup> = η(s<sub>t</sub>, z<sub>j</sub>) · A<sub>t</sub><sup>z</sup> = A(s<sub>t</sub>) ∩ Γ(s<sub>t</sub>, z<sub>j</sub>)</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demos -->
+    <section class="section" id="demos">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3">Demos</h2>
+        <div class="content">
+          <p class="demo-instructions">
+            Hover near either edge of a video to step through demos, or use the selector below each player to jump directly to a game or task. Atari recordings are bit-exact replays reconstructed from the paper's final TabPFN-3.5 and TabICLv2 evaluation trajectories (one successful trajectory per game).
+          </p>
+          <div class="demo-grid">
+            <article class="demo-domain" aria-labelledby="atari-heading">
+              <h3 class="title is-4" id="atari-heading">Atari</h3>
+              <div class="demo-viewer" data-domain="atari" role="region" aria-label="Atari demo viewer">
+                <video controls playsinline preload="metadata" poster="demos/atari/Qbert.png" aria-label="Qbert">
+                  <source src="demos/atari/Qbert.mp4" type="video/mp4">
+                  Your browser does not support embedded video. <a href="demos/atari/Qbert.mp4">Download this demo</a>.
+                </video>
+                <button class="demo-arrow demo-previous" type="button" aria-label="Previous Atari demo"><span aria-hidden="true">‹</span></button>
+                <button class="demo-arrow demo-next" type="button" aria-label="Next Atari demo"><span aria-hidden="true">›</span></button>
+              </div>
+              <div class="demo-caption">
+                <select class="demo-select" aria-label="Select Atari demo"></select>
+                <span class="demo-position"></span>
+                <a class="demo-download" href="demos/atari/Qbert.mp4" download>Download video</a>
+              </div>
+              <p class="demo-meta" aria-live="polite"></p>
+              <p class="demo-error" role="status"></p>
+            </article>
+
+            <article class="demo-domain" aria-labelledby="metaworld-heading">
+              <h3 class="title is-4" id="metaworld-heading">Meta-World</h3>
+              <div class="demo-viewer" data-domain="metaworld" role="region" aria-label="Meta-World demo viewer">
+                <video controls playsinline preload="metadata" poster="demos/metaworld/bin-picking.jpg" aria-label="Bin Picking">
+                  <source src="demos/metaworld/bin-picking.mp4" type="video/mp4">
+                  Your browser does not support embedded video. <a href="demos/metaworld/bin-picking.mp4">Download this demo</a>.
+                </video>
+                <button class="demo-arrow demo-previous" type="button" aria-label="Previous Meta-World demo"><span aria-hidden="true">‹</span></button>
+                <button class="demo-arrow demo-next" type="button" aria-label="Next Meta-World demo"><span aria-hidden="true">›</span></button>
+              </div>
+              <div class="demo-caption">
+                <select class="demo-select" aria-label="Select Meta-World demo"></select>
+                <span class="demo-position"></span>
+                <a class="demo-download" href="demos/metaworld/bin-picking.mp4" download>Download video</a>
+              </div>
+              <p class="demo-meta" aria-live="polite"></p>
+              <p class="demo-error" role="status"></p>
+            </article>
+
+            <article class="demo-domain" aria-labelledby="hierarchy-heading">
+              <h3 class="title is-4" id="hierarchy-heading">Dual-System Collaboration</h3>
+              <div class="demo-viewer" data-domain="dual-system" role="region" aria-label="Dual-System Collaboration demo viewer">
+                <video controls playsinline preload="metadata" aria-label="Pokémon">
+                  <source src="demos/dual-system/pokemon.mp4" type="video/mp4">
+                  Your browser does not support embedded video. <a href="demos/dual-system/pokemon.mp4">Download this demo</a>.
+                </video>
+                <button class="demo-arrow demo-previous" type="button" aria-label="Previous Dual-System demo"><span aria-hidden="true">‹</span></button>
+                <button class="demo-arrow demo-next" type="button" aria-label="Next Dual-System demo"><span aria-hidden="true">›</span></button>
+              </div>
+              <div class="demo-caption">
+                <select class="demo-select" aria-label="Select Dual-System demo"></select>
+                <span class="demo-position"></span>
+                <a class="demo-download" href="demos/dual-system/pokemon.mp4" download>Download video</a>
+              </div>
+              <p class="demo-meta" aria-live="polite"></p>
+              <p class="demo-error" role="status"></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experimental Results -->
+    <section class="section" id="results">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3">Experimental Results</h2>
+        <div class="content">
+          <p>
+            We evaluate (1) whether frozen tabular foundation models (<strong>TabPFN-3.5</strong> and <strong>TabICLv2</strong>) can acquire policies in context and adapt through autonomous interaction on Meta-World and Atari, and (2) whether pairing a TFM System 1 executor with an LLM System 2 planner reduces inference overhead across Pokémon, DoorKey, Catan, and Slay the Spire 2. Use the backend toggles below to switch between TFM models or compare them side-by-side.
+          </p>
+
+          <!-- 1. System 1: Meta-World -->
+          <div class="subsection-heading first">
+            <h2>Policy Acquisition &amp; Context Adaptation: Meta-World (50 Tasks)</h2>
+            <p>
+              Continuous control across all 50 Meta-World V3 manipulation tasks (128-row demonstration context, evaluated on 50 goal variants with separate reset seeds). For tasks below 50/50 at acquisition, five autonomous episodes append up to 64 outcome-labeled rows (context grows from 128 to 192 rows) with weights frozen throughout.
+            </p>
+          </div>
+
+          <div class="control-bar">
+            <div class="segmented-toggle" role="tablist" aria-label="Meta-World TFM backend" data-toggle-group="metaworld">
+              <button type="button" role="tab" aria-selected="true" data-value="tabpfn">TabPFN-3.5</button>
+              <button type="button" role="tab" aria-selected="false" data-value="tabicl">TabICLv2</button>
+              <button type="button" role="tab" aria-selected="false" data-value="both">Compare Both</button>
+            </div>
+            <a href="assets/metaworld.csv" download>Download Meta-World CSV</a>
+          </div>
+
+          <div id="mw-kpi-container" class="kpi-grid"></div>
+
+          <div id="mw-summary-wrap" class="table-scroll" tabindex="0" role="region" aria-label="Meta-World summary table"></div>
+
+          <details id="mw-details">
+            <summary>Inspect per-task Meta-World adaptation breakdown (Table A2)</summary>
+            <div class="filter-controls" id="mw-filters">
+              <div class="filter-chips" role="group" aria-label="Filter Meta-World tasks by outcome">
+                <button type="button" class="filter-chip" data-mw-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-chip" data-mw-filter="improved" aria-pressed="false">Improved</button>
+                <button type="button" class="filter-chip" data-mw-filter="declined" aria-pressed="false">Declined</button>
+                <button type="button" class="filter-chip" data-mw-filter="unchanged" aria-pressed="false">Unchanged</button>
+              </div>
+              <input type="search" class="table-search" id="mw-search" placeholder="Filter task name…" aria-label="Filter Meta-World task name">
+            </div>
+            <div id="mw-per-task-container"></div>
+          </details>
+
+          <p class="result-note" id="mw-note"></p>
+
+          <!-- 2. System 1: Atari -->
+          <div class="subsection-heading">
+            <h2>Policy Acquisition &amp; Context Adaptation: Atari (56 Games)</h2>
+            <p>
+              Discrete RAM-based control on 56 games from Atari-57 (excluding ElevatorAction). Both frozen models start from the same two PPO teacher episodes and add up to 2,000 autonomous examples over ten adaptation episodes, evaluated on ten matched seeds with a 20,000-decision cap.
+            </p>
+          </div>
+
+          <div class="control-bar">
+            <div class="segmented-toggle" role="tablist" aria-label="Atari TFM backend" data-toggle-group="atari">
+              <button type="button" role="tab" aria-selected="true" data-value="tabpfn">TabPFN-3.5</button>
+              <button type="button" role="tab" aria-selected="false" data-value="tabicl">TabICLv2</button>
+              <button type="button" role="tab" aria-selected="false" data-value="both">Compare Both</button>
+            </div>
+            <a href="assets/atari.csv" download>Download 56-Game Atari CSV</a>
+          </div>
+
+          <div id="atari-kpi-container" class="kpi-grid"></div>
+
+          <div class="table-heading">
+            <h3 class="title is-5" id="atari-highlight-title">Notable improvement cases</h3>
+          </div>
+          <div id="atari-highlight-wrap" class="table-scroll" tabindex="0" role="region" aria-label="Selected Atari results"></div>
+
+          <figure class="plot full-figure">
+            <a href="assets/atari-model-comparison.png" target="_blank" aria-label="Open full-resolution 56-game Atari comparison">
+              <img src="assets/atari-model-comparison.png" alt="Mean raw Atari returns across 56 games comparing TabPFN-3.5 and TabICLv2 with demonstrations alone (Demo) and after ten adaptation episodes (+10), averaged over ten matched seeds." loading="lazy">
+            </a>
+            <figcaption>
+              Figure 2. Mean raw Atari returns for TabPFN-3.5 and TabICLv2 with demonstrations alone (Demo) and after ten adaptation episodes (+10) across all 56 matched games (10 seeds each). † At least one evaluation episode reached the 20,000-decision cap. Click to view full resolution.
+            </figcaption>
+          </figure>
+
+          <details id="atari-details">
+            <summary>Explore all 56 Atari games (Table A1: mean ± standard deviation)</summary>
+            <div class="filter-controls">
+              <div class="filter-chips" role="group" aria-label="Filter Atari games by outcome">
+                <button type="button" class="filter-chip" data-atari-filter="all" aria-pressed="true">All (56)</button>
+                <button type="button" class="filter-chip" data-atari-filter="improved" aria-pressed="false">Improved</button>
+                <button type="button" class="filter-chip" data-atari-filter="declined" aria-pressed="false">Declined</button>
+                <button type="button" class="filter-chip" data-atari-filter="unchanged" aria-pressed="false">Unchanged</button>
+              </div>
+              <input type="search" class="table-search" id="atari-search" placeholder="Search 56 Atari games…" aria-label="Search Atari games">
+            </div>
+            <div id="atari-all-wrap" class="table-scroll" tabindex="0" role="region" aria-label="Complete 56-game Atari table"></div>
+          </details>
+
+          <p class="result-note">
+            <strong>Limitations of context adaptation.</strong> Across both benchmarks, adding autonomous interaction experience can raise or lower return because greedy collection shapes the candidate buffer, every scheduled update is accepted without a development check, and local outcome labels (Atari event windows, Meta-World potential changes) operate at shorter horizons than episode return or task success.
+          </p>
+
+          <!-- 3. Dual-System Collaboration: Pokémon, DoorKey, Catan -->
+          <div class="subsection-heading">
+            <h2>Dual-System Collaboration: Pokémon, DoorKey, and Catan</h2>
+            <p>
+              Comparing an <strong>LLM-only</strong> baseline against single-system TFM execution and collaborative <strong>LLM + TFM</strong> execution over ten matched-seed episodes per task. Switch the System 1 backend below—the LLM-only baseline stays fixed while the TFM-only and collaborative rows update.
+            </p>
+          </div>
+
+          <div class="control-bar">
+            <div class="segmented-toggle" role="tablist" aria-label="Dual-system TFM backend" data-toggle-group="collab">
+              <button type="button" role="tab" aria-selected="true" data-value="tabpfn">TabPFN 3.5</button>
+              <button type="button" role="tab" aria-selected="false" data-value="attnres">AttnRes</button>
+              <button type="button" role="tab" aria-selected="false" data-value="all">All Backends</button>
+            </div>
+            <a href="assets/collaboration.csv" download>Download Collaboration CSV</a>
+          </div>
+
+          <div id="collab-kpi-container" class="kpi-grid cols-3"></div>
+
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Dual-system collaboration results">
+            <table class="align-col2">
+              <caption id="collab-caption">Table 2. Means over ten matched-seed episodes per method. Input tokens include cached tokens.</caption>
+              <thead>
+                <tr>
+                  <th>Task</th>
+                  <th>Method</th>
+                  <th>Success rate</th>
+                  <th>Time (min)</th>
+                  <th>LLM calls</th>
+                  <th>Input tokens</th>
+                  <th>Output tokens</th>
+                </tr>
+              </thead>
+              <tbody id="collaboration-rows"></tbody>
+            </table>
+          </div>
+
+          <p class="result-note" id="collab-note"></p>
+
+          <!-- 4. Dual-System Collaboration: Slay the Spire 2 -->
+          <div class="subsection-heading">
+            <h2>Dual-System Case Study: Slay the Spire 2</h2>
+            <p>
+              Ten matched Act 1 seeds · Silent · Ascension 0. Codex (<code>gpt-6.1-sol</code>, xhigh reasoning) handles strategic noncombat choices (routes, rewards, shops, rest sites, events); frozen TabPFN-3.5 scores legal candidate actions for ordinary card play and turn ending (247-dim state–action features, 5,000-row AgenticSTS context); deterministic rules handle potions and combat card selections.
+            </p>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Mean Floor Reached</span>
+              <span class="kpi-value">9.80 → 15.90</span>
+              <span class="kpi-sub">PFN-only vs. Codex + PFN (progresses further on 9/10 seeds)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">LLM Token Reduction</span>
+              <span class="kpi-value delta-pos">−74.8%</span>
+              <span class="kpi-sub">5.742M → 1.447M tokens/run vs. Codex-only</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Active Time Reduction</span>
+              <span class="kpi-value delta-pos">−76.1%</span>
+              <span class="kpi-sub">119.18 → 28.44 min/run vs. Codex-only</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Act 1 Clear Rate</span>
+              <span class="kpi-value">10% vs. 100%</span>
+              <span class="kpi-sub">Codex + PFN vs. Codex-only (boss combat gap)</span>
+            </div>
+          </div>
+
+          <figure class="plot full-figure">
+            <a href="assets/sts2-summary.png" target="_blank" aria-label="Open full-resolution Slay the Spire 2 summary figure">
+              <img src="assets/sts2-summary.png" alt="Slay the Spire 2 Act 1 performance and inference usage across ten matched seeds: (a) highest floor reached, (b) Act 1 clear rate, (c) mean LLM tokens per run (-74.8% vs Codex), and (d) mean active execution time (-76.1% vs Codex)." loading="lazy">
+            </a>
+            <figcaption>
+              Figure 3. Slay the Spire 2 performance and inference usage on ten matched Act 1 seeds: (a) highest floor reached (mean ± sample SD), (b) boss-defeat clear rate, (c) mean LLM tokens per run, and (d) mean active execution time.
+            </figcaption>
+          </figure>
+
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Slay the Spire 2 numerical results">
+            <table>
+              <caption>Table A3. Act 1 results on ten shared seeds. Floor reached is mean ± sample standard deviation; token consumption and active execution time are averaged per run.</caption>
+              <thead>
+                <tr>
+                  <th>Agent</th>
+                  <th>Floor reached</th>
+                  <th>Clear rate (%)</th>
+                  <th>Tokens (M)</th>
+                  <th>Time (min)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>PFN</td><td>9.80 ± 4.57</td><td>10</td><td>0.000</td><td>1.65</td></tr>
+                <tr><td>Codex</td><td>17.00 ± 0.00</td><td>100</td><td>5.742</td><td>119.18</td></tr>
+                <tr class="highlight"><td>Codex + PFN</td><td>15.90 ± 2.60</td><td>10</td><td>1.447</td><td>28.44</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <details>
+            <summary>View per-seed matched progress (Figure A1) and decision allocation (Table 3)</summary>
+            <figure class="plot narrow">
+              <img src="assets/sts2-progress.png" alt="Highest floor reached by PFN, Codex + PFN, and Codex across ten matched Act 1 seeds." loading="lazy">
+              <figcaption>Figure A1. Highest floor reached on ten matched Act 1 seeds. Floor 17 does not imply successful Act 1 boss defeat.</figcaption>
+            </figure>
+            <div class="table-scroll">
+              <table class="text-table">
+                <caption>Table 3. Decision allocation in the three agents. Combat selections include discard, exhaust, and retrieval choices.</caption>
+                <thead>
+                  <tr>
+                    <th>Agent</th>
+                    <th>Card play / end turn</th>
+                    <th>Combat potions / selections</th>
+                    <th>Noncombat choices</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>PFN</td><td>PFN</td><td>Rules</td><td>Rules</td></tr>
+                  <tr><td>Codex</td><td>Codex</td><td>Codex</td><td>Codex</td></tr>
+                  <tr class="highlight"><td>Codex + PFN</td><td>PFN</td><td>Rules</td><td>Codex</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+
+          <p class="result-note">
+            <strong>Open challenge: boss combat.</strong> Despite reaching floor 15.90 on average and cutting Codex usage by three-quarters, the hybrid clears Act 1 in only 10% of runs (losing seven of eight boss encounters). All nine failed hybrid runs still held usable potions outside the auxiliary rules' coverage, highlighting selective System 2 intervention during critical combat decisions as an important direction for future work.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resources & Citation -->
+    <section class="section" id="resources">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3">Resources &amp; Citation</h2>
+        <div class="content">
+          <ul class="resource-links">
+            <li>Code: <a href="https://github.com/LAMDA-NeSy/TFM-as-Policy" target="_blank" rel="noopener">github.com/LAMDA-NeSy/TFM-as-Policy</a></li>
+            <li>Paper / arXiv: coming soon</li>
+            <li>Contact: <a href="mailto:guolz@lamda.nju.edu.cn">guolz@lamda.nju.edu.cn</a></li>
+          </ul>
+
+          <div class="citation-heading">
+            <h3 class="title is-4">BibTeX <span class="placeholder">arXiv ID pending</span></h3>
+            <button id="copy-citation" class="copy-button" type="button">Copy BibTeX</button>
+          </div>
+          <!-- Replace with the final arXiv BibTeX entry once published -->
+          <pre id="citation">@misc{yang2026tfmaspolicy,
+  title  = {TFM as Policy: Learning to Act in Context with Tabular Foundation Models},
+  author = {Xiao-Wen Yang and Jin Ye and Miao Zhou and Bei-Ning Ruan and Peng-Yu Hua and Ya-Jie Li and Bo-Wen Shi and Yu-Feng Li and Lan-Zhe Guo},
+  year   = {2026},
+  note   = {Preprint; arXiv link pending}
+}</pre>
+          <p id="copy-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This website is adapted from the <a href="https://nerfies.github.io/">Nerfies</a>
+              <a href="https://github.com/nerfies/nerfies.github.io">project page template</a> by Keunhong Park and contributors, licensed under
+              <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+            </p>
+            <p>
+              Adapted for TFM as Policy. <a href="assets/provenance.json">Asset &amp; demo provenance</a> · <a href="THIRD_PARTY_NOTICES.md">Template and font notices</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "description": "Provenance of manuscript figures and qualitative demonstration recordings bundled in the TFM as Policy project page.",
+  "figures": [
+    {
+      "file": "assets/overview.png",
+      "source": "Manuscript Figure 1 (figures/tfm_overview.png)"
+    },
+    {
+      "file": "assets/atari-model-comparison.png",
+      "source": "Manuscript Figure 2 rasterized at 300 DPI from figures/atari_model_comparison.pdf"
+    },
+    {
+      "file": "assets/sts2-summary.png",
+      "source": "Manuscript Figure 3 (figures/sts2_act1_summary.png)"
+    },
+    {
+      "file": "assets/sts2-progress.png",
+      "source": "Manuscript Figure A1 (figures/sts2_act1_progress.png)"
+    }
+  ],
+  "demos": {
+    "atari": {
+      "count": 32,
+      "source": "Bit-exact ALE/Atari-v5 replays reconstructed from the final TabPFN-3.5 and TabICLv2 evaluation trajectories (one highest-return evaluation trajectory per selected successful game; 3/3 RAM checkpoints and exact episode returns verified).",
+      "details": "demos/atari/atari_reconstructed.json"
+    },
+    "metaworld": {
+      "count": 50,
+      "source": "Meta-World V3 demonstration clips and poster frames (demos/metaworld/)."
+    },
+    "dual-system": {
+      "count": 4,
+      "source": "Qualitative dual-system recordings for Pokémon, Catan, DoorKey, and Slay the Spire 2 (demos/dual-system/)."
+    }
+  }
+}

@@ -1,0 +1,1346 @@
+[
+  {
+    "game": "Alien",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        953,
+        276.3
+      ],
+      "after10": [
+        860,
+        202
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        333,
+        132.7
+      ],
+      "after10": [
+        767,
+        616
+      ]
+    }
+  },
+  {
+    "game": "Amidar",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        63.1,
+        47.5
+      ],
+      "after10": [
+        65.7,
+        8.1
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        128.1,
+        30.5
+      ],
+      "after10": [
+        86,
+        28.2
+      ]
+    }
+  },
+  {
+    "game": "Assault",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        550.9,
+        137.1
+      ],
+      "after10": [
+        554.1,
+        140
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        588.9,
+        174.9
+      ],
+      "after10": [
+        696.8,
+        123.9
+      ]
+    }
+  },
+  {
+    "game": "Asterix",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        805,
+        466.9
+      ],
+      "after10": [
+        600,
+        478.4
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        795,
+        583.8
+      ],
+      "after10": [
+        695,
+        466.9
+      ]
+    }
+  },
+  {
+    "game": "Asteroids",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        1987,
+        774.1
+      ],
+      "after10": [
+        2092,
+        744.4
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        1373,
+        317.4
+      ],
+      "after10": [
+        1441,
+        539.2
+      ]
+    }
+  },
+  {
+    "game": "Atlantis",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        437170,
+        263161
+      ],
+      "after10": [
+        420550,
+        281494.6
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        316370,
+        299583.9
+      ],
+      "after10": [
+        440450,
+        254908.2
+      ]
+    }
+  },
+  {
+    "game": "BankHeist",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        1134,
+        11.7
+      ],
+      "after10": [
+        1135,
+        17.8
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        1104,
+        15.1
+      ],
+      "after10": [
+        1117,
+        22.6
+      ]
+    }
+  },
+  {
+    "game": "BattleZone",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        4000,
+        3055.1
+      ],
+      "after10": [
+        3300,
+        2790.9
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        5900,
+        4724.6
+      ],
+      "after10": [
+        8000,
+        5033.2
+      ]
+    }
+  },
+  {
+    "game": "BeamRider",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        751.2,
+        138.5
+      ],
+      "after10": [
+        657.6,
+        84.3
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        698,
+        190.5
+      ],
+      "after10": [
+        764.8,
+        243.2
+      ]
+    }
+  },
+  {
+    "game": "Berzerk",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        504,
+        98.6
+      ],
+      "after10": [
+        654,
+        103.4
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        545,
+        160.6
+      ],
+      "after10": [
+        570,
+        111.1
+      ]
+    }
+  },
+  {
+    "game": "Bowling",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "Boxing",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        89,
+        3.8
+      ],
+      "after10": [
+        86.5,
+        5.3
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        89.7,
+        5.3
+      ],
+      "after10": [
+        84.1,
+        8.6
+      ]
+    }
+  },
+  {
+    "game": "Breakout",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        2.8,
+        2.1
+      ],
+      "after10": [
+        0.8,
+        0.6
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        9.4,
+        8.9
+      ],
+      "after10": [
+        14.8,
+        12.1
+      ]
+    }
+  },
+  {
+    "game": "Centipede",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        2329.9,
+        821.4
+      ],
+      "after10": [
+        2812.8,
+        2196.7
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        2868.9,
+        824.7
+      ],
+      "after10": [
+        1580.1,
+        699.5
+      ]
+    }
+  },
+  {
+    "game": "ChopperCommand",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        1230,
+        362.2
+      ],
+      "after10": [
+        780,
+        198.9
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        3400,
+        1701
+      ],
+      "after10": [
+        1330,
+        817.9
+      ]
+    }
+  },
+  {
+    "game": "CrazyClimber",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        71680,
+        27196.2
+      ],
+      "after10": [
+        62540,
+        21983
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        68530,
+        29073.7
+      ],
+      "after10": [
+        65520,
+        17648
+      ]
+    }
+  },
+  {
+    "game": "Defender",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "DemonAttack",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        46,
+        20.1
+      ],
+      "after10": [
+        46,
+        27.6
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        103.5,
+        68.3
+      ],
+      "after10": [
+        228.5,
+        167
+      ]
+    }
+  },
+  {
+    "game": "DoubleDunk",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        -1,
+        2.4
+      ],
+      "after10": [
+        -1.2,
+        1.7
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        -1.6,
+        1.3
+      ],
+      "after10": [
+        -2.4,
+        3
+      ]
+    }
+  },
+  {
+    "game": "Enduro",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        38.7,
+        10.5
+      ],
+      "after10": [
+        0.2,
+        0.6
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        23,
+        10.5
+      ],
+      "after10": [
+        0.6,
+        1.9
+      ]
+    }
+  },
+  {
+    "game": "FishingDerby",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        -82.6,
+        17.7
+      ],
+      "after10": [
+        -76.6,
+        6.7
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        -81.6,
+        3.8
+      ],
+      "after10": [
+        -93.8,
+        6.2
+      ]
+    }
+  },
+  {
+    "game": "Freeway",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        21.2,
+        1.5
+      ],
+      "after10": [
+        21.2,
+        1.5
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        21.2,
+        1.5
+      ],
+      "after10": [
+        21.2,
+        1.5
+      ]
+    }
+  },
+  {
+    "game": "Frostbite",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        480,
+        481.8
+      ],
+      "after10": [
+        212,
+        19.3
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        1239,
+        821.9
+      ],
+      "after10": [
+        993,
+        245.4
+      ]
+    }
+  },
+  {
+    "game": "Gopher",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        44,
+        8.4
+      ],
+      "after10": [
+        50,
+        10.5
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        42,
+        6.3
+      ],
+      "after10": [
+        72,
+        43.4
+      ]
+    }
+  },
+  {
+    "game": "Gravitar",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        60,
+        51.6
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "Hero",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        3135,
+        0
+      ],
+      "after10": [
+        3010,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        3100,
+        24.2
+      ],
+      "after10": [
+        2499,
+        1238.2
+      ]
+    }
+  },
+  {
+    "game": "IceHockey",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        -17,
+        3.2
+      ],
+      "after10": [
+        -8.4,
+        3.1
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        -18.4,
+        1.6
+      ],
+      "after10": [
+        -28,
+        0
+      ]
+    }
+  },
+  {
+    "game": "Jamesbond",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        100,
+        33.3
+      ],
+      "after10": [
+        65,
+        24.2
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        105,
+        28.4
+      ],
+      "after10": [
+        100,
+        0
+      ]
+    }
+  },
+  {
+    "game": "Kangaroo",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "Krull",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        2744,
+        1113.2
+      ],
+      "after10": [
+        656,
+        1640.4
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        2540,
+        1082.9
+      ],
+      "after10": [
+        667,
+        1241.6
+      ]
+    }
+  },
+  {
+    "game": "KungFuMaster",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        6420,
+        3493.4
+      ],
+      "after10": [
+        6660,
+        1775.9
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        5340,
+        2720.8
+      ],
+      "after10": [
+        2120,
+        595.9
+      ]
+    }
+  },
+  {
+    "game": "MontezumaRevenge",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "MsPacman",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        90,
+        0
+      ],
+      "after10": [
+        90,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        90,
+        0
+      ],
+      "after10": [
+        90,
+        0
+      ]
+    }
+  },
+  {
+    "game": "NameThisGame",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        1648,
+        686.3
+      ],
+      "after10": [
+        2353,
+        361.4
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        1852,
+        796.7
+      ],
+      "after10": [
+        2591,
+        369.6
+      ]
+    }
+  },
+  {
+    "game": "Phoenix",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        272,
+        41.3
+      ],
+      "after10": [
+        310,
+        27.1
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        250,
+        31.6
+      ],
+      "after10": [
+        248,
+        25.3
+      ]
+    }
+  },
+  {
+    "game": "Pitfall",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        -326,
+        0
+      ],
+      "after10": [
+        -326,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        -326,
+        0
+      ],
+      "after10": [
+        -326,
+        0
+      ]
+    }
+  },
+  {
+    "game": "Pong",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        -20.6,
+        0.5
+      ],
+      "after10": [
+        -20.9,
+        0.3
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        -20.5,
+        1
+      ],
+      "after10": [
+        -20.4,
+        0.7
+      ]
+    }
+  },
+  {
+    "game": "PrivateEye",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        80,
+        42.2
+      ],
+      "after10": [
+        100,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "Qbert",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        5457.5,
+        3873.6
+      ],
+      "after10": [
+        16372.5,
+        5723.7
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        5740,
+        3517.5
+      ],
+      "after10": [
+        3995,
+        1114.8
+      ]
+    }
+  },
+  {
+    "game": "Riverraid",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        2670,
+        408.7
+      ],
+      "after10": [
+        2457,
+        135.7
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        2801,
+        328.6
+      ],
+      "after10": [
+        2455,
+        178.2
+      ]
+    }
+  },
+  {
+    "game": "RoadRunner",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        930,
+        48.3
+      ],
+      "after10": [
+        930,
+        48.3
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        930,
+        48.3
+      ],
+      "after10": [
+        930,
+        48.3
+      ]
+    }
+  },
+  {
+    "game": "Robotank",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        8.6,
+        2.7
+      ],
+      "after10": [
+        7.3,
+        3.9
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        6.1,
+        2.2
+      ],
+      "after10": [
+        12.6,
+        5.5
+      ]
+    }
+  },
+  {
+    "game": "Seaquest",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        1816,
+        18.4
+      ],
+      "after10": [
+        1768,
+        81.8
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        1792,
+        21.5
+      ],
+      "after10": [
+        1786,
+        21.2
+      ]
+    }
+  },
+  {
+    "game": "Skiing",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        -8984.1,
+        15
+      ],
+      "after10": [
+        -8984.1,
+        15
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        -8984.1,
+        15
+      ],
+      "after10": [
+        -8984.1,
+        15
+      ]
+    }
+  },
+  {
+    "game": "Solaris",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        64,
+        98.3
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        80,
+        150.8
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "SpaceInvaders",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        511,
+        69.2
+      ],
+      "after10": [
+        465.5,
+        112.1
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        494.5,
+        114.2
+      ],
+      "after10": [
+        357,
+        118.5
+      ]
+    }
+  },
+  {
+    "game": "StarGunner",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        6580,
+        3204.4
+      ],
+      "after10": [
+        5020,
+        2542.4
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        3080,
+        2050.4
+      ],
+      "after10": [
+        3080,
+        1379.9
+      ]
+    }
+  },
+  {
+    "game": "Tennis",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        -24,
+        0
+      ],
+      "after10": [
+        -24,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        -24,
+        0
+      ],
+      "after10": [
+        -24,
+        0
+      ]
+    }
+  },
+  {
+    "game": "TimePilot",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        1470,
+        1394.5
+      ],
+      "after10": [
+        450,
+        52.7
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        620,
+        63.2
+      ],
+      "after10": [
+        550,
+        52.7
+      ]
+    }
+  },
+  {
+    "game": "Tutankham",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "UpNDown",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        167509,
+        30757.3
+      ],
+      "after10": [
+        67645,
+        66056.5
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        177886,
+        23613.1
+      ],
+      "after10": [
+        87796,
+        79612.2
+      ]
+    }
+  },
+  {
+    "game": "Venture",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "VideoPinball",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        220.4,
+        103.6
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "game": "WizardOfWor",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        820,
+        887.9
+      ],
+      "after10": [
+        80,
+        168.7
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        240,
+        69.9
+      ],
+      "after10": [
+        60,
+        51.6
+      ]
+    }
+  },
+  {
+    "game": "YarsRevenge",
+    "decisionCap": true,
+    "tabpfn": {
+      "demo": [
+        16259,
+        12635.3
+      ],
+      "after10": [
+        4858.7,
+        1765.1
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        12019.5,
+        8304.2
+      ],
+      "after10": [
+        17145,
+        11619.2
+      ]
+    }
+  },
+  {
+    "game": "Zaxxon",
+    "decisionCap": false,
+    "tabpfn": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        120,
+        379.5
+      ]
+    },
+    "tabicl": {
+      "demo": [
+        0,
+        0
+      ],
+      "after10": [
+        0,
+        0
+      ]
+    }
+  }
+]

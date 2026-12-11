@@ -1,0 +1,16 @@
+Task,Method,Success,Time_min,LLM_calls,Input_tokens,Output_tokens
+Pokémon,LLM-only,9/10,5.15,21.6,594776,1357
+Pokémon,AttnRes-only,1/10,0.53,0,0,0
+Pokémon,TabPFN 3.5-only,0/10,0.33,0,0,0
+Pokémon,LLM+AttnRes,8/10,4.26,8.8,53314,4405
+Pokémon,LLM+TabPFN 3.5,8/10,2.35,8.8,53410,4503
+DoorKey,LLM-only,10/10,10.53,68.7,361117,1145
+DoorKey,AttnRes-only,0/10,0.11,0,0,0
+DoorKey,TabPFN 3.5-only,0/10,0.3,0,0,0
+DoorKey,LLM+AttnRes,10/10,3.83,12.3,146499,2173
+DoorKey,LLM+TabPFN 3.5,10/10,1.66,5.5,68101,1035
+Catan,LLM-only,10/10,19.51,56.6,1891458,6380
+Catan,AttnRes-only,1/10,10.94,0,0,0
+Catan,TabPFN 3.5-only,1/10,9.81,0,0,0
+Catan,LLM+AttnRes,10/10,7.8,26.9,78234,4928
+Catan,LLM+TabPFN 3.5,10/10,7.42,32.7,96791,6120
